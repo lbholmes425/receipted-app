@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Receipted — Privacy Policy</title><link rel="icon" href="/receipted-app/icon.png"><link rel="stylesheet" href="/receipted-app/style.css"></head><body>
 <header><nav><a class="brand" href="/receipted-app/"><img src="/receipted-app/icon.png" alt="">Receipted</a><a href="/receipted-app/support/">Support</a><a href="/receipted-app/privacy/">Privacy</a></nav></header><main>
-<h1>Privacy Policy</h1><p class="sub">Receipted for iPhone · Effective November 13, 2026</p>
+<h1>Privacy Policy</h1><p class="sub">Receipted for iPhone · Effective December 7, 2026</p>
 <p>Receipted is built to keep your receipts yours. There are no accounts, ads, analytics or tracking. This page explains exactly what leaves your phone, and why.</p>
 
 <h2>What stays on your phone</h2>
@@ -8,12 +8,12 @@
 
 <h2>Reading receipts with AI</h2>
 <p>Receipted asks before the first receipt is read, and nothing is sent unless you choose <em>Allow AI reading</em>. You can turn it off any time in <em>Settings → Read receipts with AI</em> and type receipts in yourself.</p>
-<p>When AI reading is on and you scan a receipt, its page photos and your list of expense types are sent over an encrypted connection to Receipted's server (hosted by Supabase in the United States). The server passes them to Anthropic's AI model, which reads the merchant, date, total, tax and, if printed, the card's last four digits, and sends the result back to your phone. Receipted's server does not store your photos or what was read from them.</p>
+<p>When AI reading is on and you scan a receipt, its page photos and your list of expense types are sent over an encrypted connection to Receipted's server (hosted by Supabase in the United States). The server passes them to Anthropic's AI model, which reads the merchant, date, total, tax and, if printed, the city, the card's last four digits and any invoice or booking number, and sends the result back to your phone. Receipted's server does not store your photos or what was read from them.</p>
 <p>Anthropic processes this under its commercial terms: it does not use it to train its models, and may keep it for a limited time for safety and abuse monitoring. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
 <p>For a no-receipt photo (a gas pump or parking screen), only that photo is sent. Your location is never sent to Receipted's server.</p>
 
 <h2>Daily limits</h2>
-<p>To keep the service affordable, the server counts AI reads per day. It uses a random ID made by the app when it's installed (not linked to you, your device or your Apple ID) and your network address. Neither is stored as-is: each is turned into a one-way code before it's counted, so it can't be read back. Only these coded daily counts are kept, and they are deleted after 30 days.</p>
+<p>To keep the service affordable, the server counts AI reads per day. It uses a random app ID made by Receipted the first time it's used and kept in your iPhone's Keychain, so it stays the same if the app is reinstalled, and your network address. The app ID is used only for these limits: it isn't your name, email or Apple ID, it isn't shared with anyone, and it isn't used for advertising or tracking. In Apple's privacy labels it is listed as a device ID used for app functionality, not linked to your identity. Neither is stored as-is: each is turned into a one-way code before it's counted, so it can't be read back. Only these coded daily counts are kept, and they are deleted after 30 days.</p>
 
 <h2>Location</h2>
 <p>Receipted asks for your location only when you use No-Receipt Capture. It is used on your phone, with Apple's map services, to find the merchant and address. It is saved with that receipt on your phone and printed on its missing-receipt page, which goes only where you send it.</p>
@@ -24,6 +24,12 @@
 <li><strong>Microsoft:</strong> permission to read and write files in your OneDrive (to save receipts) and to read your basic profile (to show which account is signed in).</li>
 </ul>
 <p>Receipted never sees your password. Signing out deletes the tokens from your phone.</p>
+
+<h2>Card statements</h2>
+<p>If you import a card statement (a PDF or spreadsheet from your card's website) to find missing receipts, it is read and matched on your iPhone only. Statements, their transactions and the explanations you add are never sent to Receipted's server or to the AI. They stay on your phone until you delete them or share them yourself.</p>
+
+<h2>Share extension, widget and reminders</h2>
+<p>When you send a receipt to Receipted from another app's Share button, the file is handed to Receipted through a private folder on your iPhone that only Receipted can read. The Home Screen and Lock Screen widget shows counts (receipts this statement, to review, missing) worked out on your phone; it holds no photos or receipt details. Reminders are notifications scheduled on your iPhone; nothing is sent to a server to deliver them.</p>
 
 <h2>Sharing and exports</h2>
 <p>Files you share or save, such as receipts, reports and spreadsheets, go only where you choose.</p>
